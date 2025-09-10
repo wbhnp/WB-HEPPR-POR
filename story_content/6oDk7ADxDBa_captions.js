@@ -1,0 +1,1 @@
+window.globalLoadJsAsset('story_content/6oDk7ADxDBa_captions.js', {"captions":[{"langCode":"en","data":"WEBVTT%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%203.99.34516.0%0D%0A%0D%0A00:00:00.075%20--%3E%2000:00:03.501%0D%0ASejam%20bem-vindos%20a%20este%20exerc%C3%ADcio%20interativo%20de%20simula%C3%A7%C3%A3o!%0D%0A%0D%0A"}]})
